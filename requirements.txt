@@ -1,0 +1,16 @@
+# versions we used (Python 3.11, CUDA 12.6 wheels); install torch and torchvision for your CUDA first
+torch==2.7.0
+torchvision==0.22.0
+transformers==5.27.1
+huggingface_hub
+nvdiffrast==0.4.0        # https://github.com/NVlabs/nvdiffrast
+kornia==0.9.2
+trimesh==5.2.5
+fast_simplification==0.2.0
+opencv-python-headless
+pycocotools==2.0.11
+numpy
+scipy==1.17.1
+joblib==1.6.0
+pillow
+# optional, faster WAPR networks: torch-tensorrt / tensorrt 10.16 (WAPR_BACKEND=trt)
